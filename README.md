@@ -40,7 +40,9 @@ Queen's Garden is a browser puzzle inspired by Queens / 1-star Star Battle:
   Use **Inspect queen model** for a close-up; scene export always uses the real board.
   WebGL2 is required only for the preview, not gameplay or Blender export.
 - Editable source: `assets/queen-source.blend`; portable model: `assets/queen-real.glb`.
-  Rebuild assets with Blender 4.5: `blender --background --python scripts/create-queen.py`.
+  Rebuild assets with Blender 5.2.5 LTS (shared install `C:/tools/blender/blender-5.2.5-windows-x64`):
+  `blender --background --python scripts/create-queen.py`. It gives the same geometry as the 4.5.3 build
+  (checked 2026-11-29); only the vertex order and the token render's Cycles noise differ.
   Rebuild the committed browser bundle with `npm ci` then `npm run build:renderer`.
   Queen geometry/materials are shared with export; tile bevels and studio lighting
   are preview presentation effects, not exported scene geometry.
